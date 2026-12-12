@@ -9,7 +9,7 @@ function Animedetails() {
     useEffect(() => {
         const fetchAnimeDetails = async () => {
             try {
-                const response = await axios.get(`https://api.jikan.moe/v4/anime/${id}`);
+                const response = await axios.get(`https://api.tenrai.org/v1/anime/${id}`);
                 setAnime(response.data.data);
             } catch (error) {
                 console.error('Error fetching anime details:', error);

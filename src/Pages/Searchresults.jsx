@@ -12,7 +12,7 @@ function Searchresults() {
     useEffect(() => {
         const fetchSearchResults = async () => {
             try {
-                const response = await axios.get(`https://api.jikan.moe/v4/anime?q=${searchTerm}&page=${currentPage}`);
+                const response = await axios.get(`https://api.tenrai.org/v1/anime?q=${searchTerm}&page=${currentPage}`);
                 setAnimeList(response.data.data);
                 setLastPage(response.data.pagination.last_visible_page || 1);
             } catch (error) {

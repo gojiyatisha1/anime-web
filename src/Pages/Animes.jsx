@@ -12,7 +12,7 @@ function Animes() {
     useEffect(() => {
         const fetchTopAnimes = async () => {
             try {
-                const response = await axios.get('https://api.jikan.moe/v4/top/anime');
+                const response = await axios.get('https://api.tenrai.org/v1 /top/anime');
                 setTopAnimes(response.data.data);
             } catch (error) {
                 console.error('Error fetching top anime data:', error);
@@ -25,7 +25,7 @@ function Animes() {
     useEffect(() => {
         const fetchAnimeList = async () => {
             try {
-                const response = await axios.get(`https://api.jikan.moe/v4/anime?page=${currentPage}`);
+                const response = await axios.get(`https://api.tenrai.org/v1/anime?page=${currentPage}`);
                 setAnimeList(response.data.data);
                 setLastPage(response.data.pagination.last_visible_page);
             } catch (error) {

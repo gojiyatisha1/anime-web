@@ -12,7 +12,7 @@ function Animesbygenre() {
         const fetchAnimeList = async () => {
             try {
                 const response = await axios.get(
-                    `https://api.jikan.moe/v4/anime?genres=${genreId}&page=${currentPage}`
+                    `https://api.tenrai.org/v1/anime?genres=${genreId}&page=${currentPage}`
                 );
                 setAnimeList(response.data.data);
                 setLastPage(response.data.pagination.last_visible_page);

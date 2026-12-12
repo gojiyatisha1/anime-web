@@ -9,7 +9,7 @@ function Home() {
     useEffect(() => {
         const fetchGenres = async () => {
             try {
-                const response = await axios.get('https://api.jikan.moe/v4/genres/anime');
+                const response = await axios.get('https://api.tenrai.org/v1/genres/anime');
                 setGenres(response.data.data.slice(0, 8));
             } catch (error) {
                 console.error('Error fetching genres:', error);
@@ -27,7 +27,7 @@ function Home() {
     useEffect(() => {
         const fetchTopAnimes = async () => {
             try {
-                const response = await axios.get('https://api.jikan.moe/v4/top/anime');
+                const response = await axios.get('https://api.tenrai.org/v1/top/anime');
                 setTopAnimes(response.data.data);
             } catch (error) {
                 console.error('Error fetching top anime data:', error);
